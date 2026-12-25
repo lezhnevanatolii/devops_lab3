@@ -1,3 +1,1 @@
-test text
-
-Hello, Local World!
+Server Version
